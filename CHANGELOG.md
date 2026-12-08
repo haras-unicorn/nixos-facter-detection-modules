@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.4](https://github.com/haras-unicorn/nixos-facter-detection-modules/compare/v1.1.3...v1.1.4) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** nixos 26.11 ([#15](https://github.com/haras-unicorn/nixos-facter-detection-modules/issues/15)) ([3f5ec78](https://github.com/haras-unicorn/nixos-facter-detection-modules/commit/3f5ec787fdb72f270f42dbe016f309b41fd176eb))
+
 ## [1.1.3](https://github.com/haras-unicorn/nixos-facter-detection-modules/compare/v1.1.2...v1.1.3) (2026-10-01)
 
 
