@@ -19,7 +19,7 @@ in
 {
   self.lib.hex.hexToDec = hexToDec;
 
-  flake.tests.hex = {
+  self.unitTests.hex = {
     test-hex-zero = {
       expr = hexToDec "0";
       expected = 0;

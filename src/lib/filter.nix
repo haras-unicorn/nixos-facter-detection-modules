@@ -25,7 +25,7 @@
     );
   };
 
-  flake.tests = {
+  self.unitTests = {
     filterAttrsAndListsRecursive =
       let
         filter = selfLib.filter.filterAttrsAndListsRecursive;
